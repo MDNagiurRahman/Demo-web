@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(to top,
+            rgba(0, 0, 0, 0.5) 50%,
+            rgba(0, 0, 0, 0.5) 50%),
+        url(1.jpg);
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.navbar {
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+    margin-top: 5px;
+    
+}
+.logo{
+    color: orange;
+    font-family: Arial;
+    font-size: 35px;
+    float: left;
+}
+
+.menu{
+    width: 400px; ;
+    float: left;
+}
+
+ul{
+    display:flex;
+    justify-content: center;
+    margin-top: 30px;
+    
+      
+}
+ul li{
+    list-style: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.2s ease-in-out;
+}
+ul li a:hover{
+    color: orange;
+}
+.search{
+    width: 330px;
+    float: left;
+    margin-left: 270px;
+}
+.srch{
+    font-family: 'Times New Roman';
+    width: 200px;
+    height: 40px;
+    background: transparent;
+    border: solid 1px #97670d;
+    margin-top: 13px;
+    color: white;
+    border-right: none;
+    font-size: 16px;
+    float: left;
+    padding: 10px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+.btn{
+    margin-top: 13px;
+    background-color: rgb(191, 188, 188);
+    width: 100px;
+    height: 30px;
+    background: orange;
+    border: 2px solid orange;
+    margin-top: 17px;
+    color: rgb(255, 242, 242);
+    font-size: 15px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.srch:focus{
+   outline: none; 
+}
+.btn:focus {
+    outline: none;
+}
